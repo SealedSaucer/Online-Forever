@@ -46,9 +46,10 @@ You will need an user token inorder to use this code. You can obtain it by doing
 ## 🛠️ Installation
 
 1. Install [Python](https://python.org/downloads) on your machine (Make sure you add it to [PATH](https://i.imgur.com/Ukl6HdQ.png))
-3. Download the repository and extract it
-4. Open the `main.py` file and modify both the status mode and custom status, if you want to make any adjustments
-5. Save the file
+2. Download the repository and extract it
+3. Open `config.py` and paste your Discord token inside the quotation marks
+4. Optionally open `main.py` and modify the status mode and custom status
+5. Save the files
 6. Open command prompt inside the folder and run `pip install -r requirements.txt`
 7. Once the packages are downloaded, either double-click the `main.py` file in order to run it or open command prompt and run `python main.py`
 
